@@ -44,4 +44,3 @@ Data Structures - Java
 1. **Raghad Yassin Omar Ali Mansur** - IS - G-A
 2. **Ibtihal Shaabin** - IS - G-A
 3. **Asma Al-Himyari** - IS - G-A
-4.
